@@ -8,7 +8,7 @@ import (
 	"regexp"
 	"time"
 
-	"github.com/rbaliyan/event/v3/health"
+	"github.com/100msai/event/v3/health"
 )
 
 // validIdentifier matches safe SQL identifiers (alphanumeric and underscores).

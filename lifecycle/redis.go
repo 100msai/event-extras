@@ -7,7 +7,7 @@ import (
 	"strconv"
 	"time"
 
-	"github.com/rbaliyan/event/v3/health"
+	"github.com/100msai/event/v3/health"
 	"github.com/redis/go-redis/v9"
 )
 

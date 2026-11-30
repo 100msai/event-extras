@@ -84,7 +84,7 @@ func NewMetrics(opts ...MetricsOption) (*Metrics, error) {
 		prefix = o.namespace + "_"
 	}
 
-	meter := o.meterProvider.Meter("github.com/rbaliyan/event-extras/ratelimit")
+	meter := o.meterProvider.Meter("github.com/100msai/event-extras/ratelimit")
 
 	allowedCounter, err := meter.Int64Counter(
 		prefix+"ratelimit_allowed_total",

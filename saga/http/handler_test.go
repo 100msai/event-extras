@@ -13,8 +13,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/rbaliyan/event-extras/saga"
-	sagahttp "github.com/rbaliyan/event-extras/saga/http"
+	"github.com/100msai/event-extras/saga"
+	sagahttp "github.com/100msai/event-extras/saga/http"
 )
 
 func newStore(t *testing.T) *saga.MemoryStore {

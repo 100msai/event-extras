@@ -13,7 +13,7 @@ go mod tidy            # Clean up dependencies
 
 ## Project Overview
 
-Event Extras (`github.com/rbaliyan/event-extras`) provides extended functionality packages for the [event](https://github.com/rbaliyan/event) library. These packages add capabilities like rate limiting and saga orchestration that complement the core event library.
+Event Extras (`github.com/100msai/event-extras`) provides extended functionality packages for the [event](https://github.com/100msai/event) library. These packages add capabilities like rate limiting and saga orchestration that complement the core event library.
 
 ## Architecture
 
@@ -214,7 +214,7 @@ s, err := saga.New("order-creation", steps,
 
 ## Dependencies
 
-- `github.com/rbaliyan/event/v3` - Core event library and backoff strategies
+- `github.com/100msai/event/v3` - Core event library and backoff strategies
 - `github.com/redis/go-redis/v9` - Redis client for distributed implementations
 - `go.mongodb.org/mongo-driver` - MongoDB driver
 - `go.opentelemetry.io/otel` - OpenTelemetry metrics
@@ -222,9 +222,9 @@ s, err := saga.New("order-creation", steps,
 
 ## Related Libraries
 
-- `github.com/rbaliyan/event/v3` - Core event bus with transports
+- `github.com/100msai/event/v3` - Core event bus with transports
 - `github.com/rbaliyan/event-scheduler` - Delayed/scheduled message delivery
-- `github.com/rbaliyan/event-dlq` - Dead-letter queue management
+- `github.com/100msai/event-dlq` - Dead-letter queue management
 
 ## Testing
 

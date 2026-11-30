@@ -1,18 +1,18 @@
 # Event Extras
 
-[![CI](https://github.com/rbaliyan/event-extras/actions/workflows/ci.yml/badge.svg)](https://github.com/rbaliyan/event-extras/actions/workflows/ci.yml)
-[![Go Reference](https://pkg.go.dev/badge/github.com/rbaliyan/event-extras.svg)](https://pkg.go.dev/github.com/rbaliyan/event-extras)
-[![Go Report Card](https://goreportcard.com/badge/github.com/rbaliyan/event-extras)](https://goreportcard.com/report/github.com/rbaliyan/event-extras)
-[![Release](https://img.shields.io/github/v/release/rbaliyan/event-extras)](https://github.com/rbaliyan/event-extras/releases/latest)
+[![CI](https://github.com/100msai/event-extras/actions/workflows/ci.yml/badge.svg)](https://github.com/100msai/event-extras/actions/workflows/ci.yml)
+[![Go Reference](https://pkg.go.dev/badge/github.com/100msai/event-extras.svg)](https://pkg.go.dev/github.com/100msai/event-extras)
+[![Go Report Card](https://goreportcard.com/badge/github.com/100msai/event-extras)](https://goreportcard.com/report/github.com/100msai/event-extras)
+[![Release](https://img.shields.io/github/v/release/100msai/event-extras)](https://github.com/100msai/event-extras/releases/latest)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
-[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/rbaliyan/event-extras/badge)](https://scorecard.dev/viewer/?uri=github.com/rbaliyan/event-extras)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/100msai/event-extras/badge)](https://scorecard.dev/viewer/?uri=github.com/100msai/event-extras)
 
-Extended functionality packages for the [event](https://github.com/rbaliyan/event) library.
+Extended functionality packages for the [event](https://github.com/100msai/event) library.
 
 ## Installation
 
 ```bash
-go get github.com/rbaliyan/event-extras
+go get github.com/100msai/event-extras
 ```
 
 ## Packages
@@ -22,7 +22,7 @@ go get github.com/rbaliyan/event-extras
 Rate limiting for event processing with local and distributed implementations.
 
 ```go
-import "github.com/rbaliyan/event-extras/ratelimit"
+import "github.com/100msai/event-extras/ratelimit"
 ```
 
 #### Implementations
@@ -92,7 +92,7 @@ result := limiter.Health(ctx)
 Saga pattern for distributed transactions with automatic compensation.
 
 ```go
-import "github.com/rbaliyan/event-extras/saga"
+import "github.com/100msai/event-extras/saga"
 ```
 
 #### Core Concepts
@@ -249,7 +249,7 @@ pod calls `lifecycle.Once`; one wins the claim and runs the body, the rest
 observe and skip.
 
 ```go
-import "github.com/rbaliyan/event-extras/lifecycle"
+import "github.com/100msai/event-extras/lifecycle"
 ```
 
 #### Basic Usage
@@ -342,10 +342,10 @@ store, _ := lifecycle.NewMongoStore(db,
 
 ## Related Packages
 
-- [event](https://github.com/rbaliyan/event) - Core event pub-sub library
-- [event-dlq](https://github.com/rbaliyan/event-dlq) - Dead letter queue
+- [event](https://github.com/100msai/event) - Core event pub-sub library
+- [event-dlq](https://github.com/100msai/event-dlq) - Dead letter queue
 - [event-scheduler](https://github.com/rbaliyan/event-scheduler) - Delayed message delivery
-- [event-mongodb](https://github.com/rbaliyan/event-mongodb) - MongoDB change stream transport
+- [event-mongodb](https://github.com/100msai/event-mongodb) - MongoDB change stream transport
 
 ## License
 

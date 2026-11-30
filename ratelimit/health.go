@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/rbaliyan/event/v3/health"
+	"github.com/100msai/event/v3/health"
 )
 
 // Health performs a health check on the RedisLimiter.

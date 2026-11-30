@@ -7,8 +7,8 @@ import (
 	"log/slog"
 	"time"
 
-	eventerrors "github.com/rbaliyan/event/v3/errors"
-	"github.com/rbaliyan/event/v3/health"
+	eventerrors "github.com/100msai/event/v3/errors"
+	"github.com/100msai/event/v3/health"
 	"go.mongodb.org/mongo-driver/v2/bson"
 	"go.mongodb.org/mongo-driver/v2/mongo"
 	"go.mongodb.org/mongo-driver/v2/mongo/options"

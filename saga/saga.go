@@ -124,8 +124,8 @@ import (
 	"log/slog"
 	"time"
 
-	"github.com/rbaliyan/event/v3/backoff"
-	eventerrors "github.com/rbaliyan/event/v3/errors"
+	"github.com/100msai/event/v3/backoff"
+	eventerrors "github.com/100msai/event/v3/errors"
 )
 
 // Step represents a single step in a saga.
@@ -290,7 +290,7 @@ type StoreFilter struct {
 }
 
 // BackoffStrategy is an alias for backoff.Strategy from the main event library.
-// All implementations from github.com/rbaliyan/event/v3/backoff can be used directly.
+// All implementations from github.com/100msai/event/v3/backoff can be used directly.
 //
 // Implementations must be stateless and safe for concurrent use.
 type BackoffStrategy = backoff.Strategy

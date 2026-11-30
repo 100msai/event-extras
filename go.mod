@@ -1,12 +1,12 @@
-module github.com/rbaliyan/event-extras
+module github.com/100msai/event-extras
 
 go 1.26.5
 
 require (
+	github.com/100msai/event/v3 v3.20.1
 	github.com/DATA-DOG/go-sqlmock v1.5.2
 	github.com/alicebob/miniredis/v2 v2.38.0
 	github.com/lib/pq v1.12.3
-	github.com/rbaliyan/event/v3 v3.17.5
 	github.com/redis/go-redis/v9 v9.21.0
 	github.com/stretchr/testify v1.11.1
 	go.mongodb.org/mongo-driver/v2 v2.8.0

@@ -4,7 +4,7 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/rbaliyan/event-extras/lifecycle"
+	"github.com/100msai/event-extras/lifecycle"
 )
 
 // Example_onDeploymentStart demonstrates the canonical use case: a
@@ -15,7 +15,7 @@ func Example_onDeploymentStart() {
 	store := lifecycle.NewMemoryStore()
 	ctx := context.Background()
 
-	// Version comes from your build metadata (e.g. github.com/rbaliyan/go-version).
+	// Version comes from your build metadata (e.g. github.com/100msai/go-version).
 	hook := lifecycle.Hook{
 		Name:    "users-table-migration",
 		Version: "v1.2.3",
