@@ -30,7 +30,7 @@ import (
 	"strconv"
 	"time"
 
-	"github.com/rbaliyan/event-extras/saga"
+	"github.com/100msai/event-extras/saga"
 )
 
 // defaultListLimit is the default page size for list responses when no limit

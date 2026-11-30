@@ -7,8 +7,8 @@ import (
 	"strconv"
 	"time"
 
-	eventerrors "github.com/rbaliyan/event/v3/errors"
-	"github.com/rbaliyan/event/v3/health"
+	eventerrors "github.com/100msai/event/v3/errors"
+	"github.com/100msai/event/v3/health"
 	"github.com/redis/go-redis/v9"
 )
 

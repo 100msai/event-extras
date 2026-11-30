@@ -2,7 +2,7 @@
 //
 // # Error Handling
 //
-// This package uses shared error types from github.com/rbaliyan/event/v3/errors
+// This package uses shared error types from github.com/100msai/event/v3/errors
 // for consistent error handling across the event ecosystem.
 //
 // Version Conflicts:
@@ -32,7 +32,7 @@
 package saga
 
 import (
-	eventerrors "github.com/rbaliyan/event/v3/errors"
+	eventerrors "github.com/100msai/event/v3/errors"
 )
 
 // IsVersionConflict checks if an error indicates a version conflict.

@@ -5,7 +5,7 @@ import (
 	"testing"
 	"time"
 
-	eventerrors "github.com/rbaliyan/event/v3/errors"
+	eventerrors "github.com/100msai/event/v3/errors"
 
 	"github.com/alicebob/miniredis/v2"
 	"github.com/redis/go-redis/v9"
