@@ -25,7 +25,8 @@ jobs:
       - name: Set up Go (private modules)
         uses: ./.github/actions/setup-go-private
         with:
-          token: ${{ secrets.HMSAI_GIT_TOKEN }}
+          token: ${{ secrets.DOCKER_GIT_TOKEN }}
+          username: x-access-token
 
       - name: Build
         run: go build -v ./...
@@ -81,7 +82,8 @@ jobs:
       - name: Set up Go (private modules)
         uses: ./.github/actions/setup-go-private
         with:
-          token: ${{ secrets.HMSAI_GIT_TOKEN }}
+          token: ${{ secrets.DOCKER_GIT_TOKEN }}
+          username: x-access-token
 
       - name: Verify all backends are reachable
         run: |
@@ -122,7 +124,8 @@ jobs:
       - name: Set up Go (private modules)
         uses: ./.github/actions/setup-go-private
         with:
-          token: ${{ secrets.HMSAI_GIT_TOKEN }}
+          token: ${{ secrets.DOCKER_GIT_TOKEN }}
+          username: x-access-token
 
       - name: Run golangci-lint
         uses: golangci/golangci-lint-action@ba0d7d2ec06a0ea1cb5fa41b2e4a3ab91d21278a # v9
@@ -144,7 +147,8 @@ jobs:
       - name: Set up Go (private modules)
         uses: ./.github/actions/setup-go-private
         with:
-          token: ${{ secrets.HMSAI_GIT_TOKEN }}
+          token: ${{ secrets.DOCKER_GIT_TOKEN }}
+          username: x-access-token
 
       - name: Initialize CodeQL
         uses: github/codeql-action/init@99df26d4f13ea111d4ec1a7dddef6063f76b97e9 # v3

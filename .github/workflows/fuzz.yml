@@ -35,7 +35,8 @@ jobs:
       - name: Set up Go (private modules)
         uses: ./.github/actions/setup-go-private
         with:
-          token: ${{ secrets.HMSAI_GIT_TOKEN }}
+          token: ${{ secrets.DOCKER_GIT_TOKEN }}
+          username: x-access-token
 
       # On pull requests, replay the committed seed corpus quickly; on the
       # nightly schedule, run a real time-boxed campaign per target.

@@ -27,7 +27,8 @@ jobs:
       - name: Set up Go (private modules)
         uses: ./.github/actions/setup-go-private
         with:
-          token: ${{ secrets.HMSAI_GIT_TOKEN }}
+          token: ${{ secrets.DOCKER_GIT_TOKEN }}
+          username: x-access-token
 
       # Deterministic, no external services: only the Memory + miniredis benches
       # run in the gate (Postgres/Mongo subtests skip without env vars).
